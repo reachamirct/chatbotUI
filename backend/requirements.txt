@@ -121,7 +121,7 @@ azure-storage-blob==12.24.1
 ldap3==2.9.1
 
 ## Firecrawl
-firecrawl-py==1.12.0
+firecrawl-py==2.12.0
 
 ## Trace
 opentelemetry-api==1.31.1
